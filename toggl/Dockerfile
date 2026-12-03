@@ -7,7 +7,7 @@ ARG NODE_VERSION=24
 FROM node:${NODE_VERSION}-alpine
 
 # renovate: datasource=npm depName=@togglhq/mcp
-ARG TOGGL_MCP_VERSION=1.14.1
+ARG TOGGL_MCP_VERSION=1.15.2
 # renovate: datasource=npm depName=supergateway
 ARG SUPERGATEWAY_VERSION=4.3.1
 RUN npm install -g @togglhq/mcp@${TOGGL_MCP_VERSION} supergateway@${SUPERGATEWAY_VERSION} \
